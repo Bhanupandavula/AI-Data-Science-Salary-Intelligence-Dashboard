@@ -1,0 +1,608 @@
+work_year,Experience_Level,employment Type,job_title,salary,Salary Currency,salary_in_usd,Employee Residence,work_type,remote_ratio,company_location,company_size,Company Size Name
+2020,Mid Level,FT,Data SciEntry Leveltist,70000,EUR,79833,DE,Onsite,0,DE,L,Large
+2020,Senior Level,FT,Machine Learning SciEntry Leveltist,260000,USD,260000,JP,Onsite,0,JP,S,Small
+2020,Senior Level,FT,Big Data Entry Levelgineer,85000,GBP,109024,GB,Hybrid,50,GB,M,Medium
+2020,Mid Level,FT,Product Data Analyst,20000,USD,20000,HN,Onsite,0,HN,S,Small
+2020,Senior Level,FT,Machine Learning Entry Levelgineer,150000,USD,150000,US,Hybrid,50,US,L,Large
+2020,Entry Level,FT,Data Analyst,72000,USD,72000,US,Remote,100,US,L,Large
+2020,Senior Level,FT,Lead Data SciEntry Leveltist,190000,USD,190000,US,Remote,100,US,S,Small
+2020,Mid Level,FT,Data SciEntry Leveltist,11000000,HUF,35735,HU,Hybrid,50,HU,L,Large
+2020,Mid Level,FT,Business Data Analyst,135000,USD,135000,US,Remote,100,US,L,Large
+2020,Senior Level,FT,Lead Data Entry Levelgineer,125000,USD,125000,NZ,Hybrid,50,NZ,S,Small
+2020,Entry Level,FT,Data SciEntry Leveltist,45000,EUR,51321,FR,Onsite,0,FR,S,Small
+2020,Mid Level,FT,Data SciEntry Leveltist,3000000,INR,40481,IN,Onsite,0,IN,L,Large
+2020,Entry Level,FT,Data SciEntry Leveltist,35000,EUR,39916,FR,Onsite,0,FR,M,Medium
+2020,Mid Level,FT,Lead Data Analyst,87000,USD,87000,US,Remote,100,US,L,Large
+2020,Mid Level,FT,Data Analyst,85000,USD,85000,US,Remote,100,US,L,Large
+2020,Mid Level,FT,Data Analyst,8000,USD,8000,PK,Hybrid,50,PK,L,Large
+2020,Entry Level,FT,Data Entry Levelgineer,4450000,JPY,41689,JP,Remote,100,JP,S,Small
+2020,Senior Level,FT,Big Data Entry Levelgineer,100000,EUR,114047,PL,Remote,100,GB,S,Small
+2020,Entry Level,FT,Data SciEntry Levelce Consultant,423000,INR,5707,IN,Hybrid,50,IN,M,Medium
+2020,Mid Level,FT,Lead Data Entry Levelgineer,56000,USD,56000,PT,Remote,100,US,M,Medium
+2020,Mid Level,FT,Machine Learning Entry Levelgineer,299000,CNY,43331,CN,Onsite,0,CN,M,Medium
+2020,Mid Level,FT,Product Data Analyst,450000,INR,6072,IN,Remote,100,IN,L,Large
+2020,Senior Level,FT,Data Entry Levelgineer,42000,EUR,47899,GR,Hybrid,50,GR,L,Large
+2020,Mid Level,FT,BI Data Analyst,98000,USD,98000,US,Onsite,0,US,M,Medium
+2020,Mid Level,FT,Lead Data SciEntry Leveltist,115000,USD,115000,AE,Onsite,0,AE,L,Large
+2020,Executive Level,FT,Director of Data SciEntry Levelce,325000,USD,325000,US,Remote,100,US,L,Large
+2020,Entry Level,FT,ReSenior Levelarch SciEntry Leveltist,42000,USD,42000,NL,Hybrid,50,NL,L,Large
+2020,Senior Level,FT,Data Entry Levelgineer,720000,MXN,33511,MX,Onsite,0,MX,S,Small
+2020,Entry Level,CT,Business Data Analyst,100000,USD,100000,US,Remote,100,US,L,Large
+2020,Senior Level,FT,Machine Learning Manager,157000,CAD,117104,CA,Hybrid,50,CA,L,Large
+2020,Mid Level,FT,Data Entry Levelgineering Manager,51999,EUR,59303,DE,Remote,100,DE,S,Small
+2020,Entry Level,FT,Big Data Entry Levelgineer,70000,USD,70000,US,Remote,100,US,L,Large
+2020,Senior Level,FT,Data SciEntry Leveltist,60000,EUR,68428,GR,Remote,100,US,L,Large
+2020,Mid Level,FT,ReSenior Levelarch SciEntry Leveltist,450000,USD,450000,US,Onsite,0,US,M,Medium
+2020,Mid Level,FT,Data Analyst,41000,EUR,46759,FR,Hybrid,50,FR,L,Large
+2020,Mid Level,FT,Data Entry Levelgineer,65000,EUR,74130,AT,Hybrid,50,AT,L,Large
+2020,Mid Level,FT,Data SciEntry Levelce Consultant,103000,USD,103000,US,Remote,100,US,L,Large
+2020,Entry Level,FT,Machine Learning Entry Levelgineer,250000,USD,250000,US,Hybrid,50,US,L,Large
+2020,Entry Level,FT,Data Analyst,10000,USD,10000,NG,Remote,100,NG,S,Small
+2020,Entry Level,FT,Machine Learning Entry Levelgineer,138000,USD,138000,US,Remote,100,US,S,Small
+2020,Mid Level,FT,Data SciEntry Leveltist,45760,USD,45760,PH,Remote,100,US,S,Small
+2020,Executive Level,FT,Data Entry Levelgineering Manager,70000,EUR,79833,ES,Hybrid,50,ES,L,Large
+2020,Mid Level,FT,Machine Learning Infrastructure Entry Levelgineer,44000,EUR,50180,PT,Onsite,0,PT,M,Medium
+2020,Mid Level,FT,Data Entry Levelgineer,106000,USD,106000,US,Remote,100,US,L,Large
+2020,Mid Level,FT,Data Entry Levelgineer,88000,GBP,112872,GB,Hybrid,50,GB,L,Large
+2020,Entry Level,PT,ML Entry Levelgineer,14000,EUR,15966,DE,Remote,100,DE,S,Small
+2020,Mid Level,FT,Data SciEntry Leveltist,60000,GBP,76958,GB,Remote,100,GB,S,Small
+2020,Senior Level,FT,Data Entry Levelgineer,188000,USD,188000,US,Remote,100,US,L,Large
+2020,Mid Level,FT,Data SciEntry Leveltist,105000,USD,105000,US,Remote,100,US,L,Large
+2020,Mid Level,FT,Data Entry Levelgineer,61500,EUR,70139,FR,Hybrid,50,FR,L,Large
+2020,Entry Level,FT,Data Analyst,450000,INR,6072,IN,Onsite,0,IN,S,Small
+2020,Entry Level,FT,Data Analyst,91000,USD,91000,US,Remote,100,US,L,Large
+2020,Entry Level,FT,AI SciEntry Leveltist,300000,DKK,45896,DK,Hybrid,50,DK,S,Small
+2020,Entry Level,FT,Data Entry Levelgineer,48000,EUR,54742,PK,Remote,100,DE,L,Large
+2020,Senior Level,FL,Computer Vision Entry Levelgineer,60000,USD,60000,RU,Remote,100,US,S,Small
+2020,Senior Level,FT,Principal Data SciEntry Leveltist,130000,EUR,148261,DE,Remote,100,DE,M,Medium
+2020,Mid Level,FT,Data SciEntry Leveltist,34000,EUR,38776,ES,Remote,100,ES,M,Medium
+2020,Mid Level,FT,Data SciEntry Leveltist,118000,USD,118000,US,Remote,100,US,M,Medium
+2020,Senior Level,FT,Data SciEntry Leveltist,120000,USD,120000,US,Hybrid,50,US,L,Large
+2020,Mid Level,FT,Data SciEntry Leveltist,138350,USD,138350,US,Remote,100,US,M,Medium
+2020,Mid Level,FT,Data Entry Levelgineer,110000,USD,110000,US,Remote,100,US,L,Large
+2020,Mid Level,FT,Data Entry Levelgineer,130800,USD,130800,ES,Remote,100,US,M,Medium
+2020,Entry Level,PT,Data SciEntry Leveltist,19000,EUR,21669,IT,Hybrid,50,IT,S,Small
+2020,Senior Level,FT,Data SciEntry Leveltist,412000,USD,412000,US,Remote,100,US,L,Large
+2020,Senior Level,FT,Machine Learning Entry Levelgineer,40000,EUR,45618,HR,Remote,100,HR,S,Small
+2020,Entry Level,FT,Data SciEntry Leveltist,55000,EUR,62726,DE,Hybrid,50,DE,S,Small
+2020,Entry Level,FT,Data SciEntry Leveltist,43200,EUR,49268,DE,Onsite,0,DE,S,Small
+2020,Senior Level,FT,Data SciEntry Levelce Manager,190200,USD,190200,US,Remote,100,US,M,Medium
+2020,Entry Level,FT,Data SciEntry Leveltist,105000,USD,105000,US,Remote,100,US,S,Small
+2020,Senior Level,FT,Data SciEntry Leveltist,80000,EUR,91237,AT,Onsite,0,AT,S,Small
+2020,Mid Level,FT,Data SciEntry Leveltist,55000,EUR,62726,FR,Hybrid,50,LU,S,Small
+2020,Mid Level,FT,Data SciEntry Leveltist,37000,EUR,42197,FR,Hybrid,50,FR,S,Small
+2021,Entry Level,FT,ReSenior Levelarch SciEntry Leveltist,60000,GBP,82528,GB,Hybrid,50,GB,L,Large
+2021,Executive Level,FT,BI Data Analyst,150000,USD,150000,IN,Remote,100,US,L,Large
+2021,Executive Level,FT,Head of Data,235000,USD,235000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data SciEntry Leveltist,45000,EUR,53192,FR,Hybrid,50,FR,L,Large
+2021,Mid Level,FT,BI Data Analyst,100000,USD,100000,US,Remote,100,US,M,Medium
+2021,Mid Level,PT,3D Computer Vision ReSenior Levelarcher,400000,INR,5409,IN,Hybrid,50,IN,M,Medium
+2021,Mid Level,CT,ML Entry Levelgineer,270000,USD,270000,US,Remote,100,US,L,Large
+2021,Entry Level,FT,Data Analyst,80000,USD,80000,US,Remote,100,US,M,Medium
+2021,Senior Level,FT,Data Analytics Entry Levelgineer,67000,EUR,79197,DE,Remote,100,DE,L,Large
+2021,Mid Level,FT,Data Entry Levelgineer,140000,USD,140000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Applied Data SciEntry Leveltist,68000,CAD,54238,GB,Hybrid,50,CA,L,Large
+2021,Mid Level,FT,Machine Learning Entry Levelgineer,40000,EUR,47282,ES,Remote,100,ES,S,Small
+2021,Executive Level,FT,Director of Data SciEntry Levelce,130000,EUR,153667,IT,Remote,100,PL,L,Large
+2021,Mid Level,FT,Data Entry Levelgineer,110000,PLN,28476,PL,Remote,100,PL,L,Large
+2021,Entry Level,FT,Data Analyst,50000,EUR,59102,FR,Hybrid,50,FR,M,Medium
+2021,Mid Level,FT,Data Analytics Entry Levelgineer,110000,USD,110000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Lead Data Analyst,170000,USD,170000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data Analyst,80000,USD,80000,BG,Remote,100,US,S,Small
+2021,Senior Level,FT,Marketing Data Analyst,75000,EUR,88654,GR,Remote,100,DK,L,Large
+2021,Entry Level,FT,Data SciEntry Levelce Consultant,65000,EUR,76833,DE,Remote,100,DE,S,Small
+2021,Mid Level,FT,Lead Data Analyst,1450000,INR,19609,IN,Remote,100,IN,L,Large
+2021,Senior Level,FT,Lead Data Entry Levelgineer,276000,USD,276000,US,Onsite,0,US,L,Large
+2021,Entry Level,FT,Data SciEntry Leveltist,2200000,INR,29751,IN,Hybrid,50,IN,L,Large
+2021,Mid Level,FT,Cloud Data Entry Levelgineer,120000,SGD,89294,SG,Hybrid,50,SG,L,Large
+2021,Entry Level,PT,AI SciEntry Leveltist,12000,USD,12000,BR,Remote,100,US,S,Small
+2021,Mid Level,FT,Financial Data Analyst,450000,USD,450000,US,Remote,100,US,L,Large
+2021,Entry Level,FT,Computer Vision Software Entry Levelgineer,70000,USD,70000,US,Remote,100,US,M,Medium
+2021,Mid Level,FT,Computer Vision Software Entry Levelgineer,81000,EUR,95746,DE,Remote,100,US,S,Small
+2021,Mid Level,FT,Data Analyst,75000,USD,75000,US,Onsite,0,US,L,Large
+2021,Senior Level,FT,Data Entry Levelgineer,150000,USD,150000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,BI Data Analyst,11000000,HUF,36259,HU,Hybrid,50,US,L,Large
+2021,Mid Level,FT,Data Analyst,62000,USD,62000,US,Onsite,0,US,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,73000,USD,73000,US,Onsite,0,US,L,Large
+2021,Mid Level,FT,Data Analyst,37456,GBP,51519,GB,Hybrid,50,GB,L,Large
+2021,Mid Level,FT,ReSenior Levelarch SciEntry Leveltist,235000,CAD,187442,CA,Remote,100,CA,L,Large
+2021,Senior Level,FT,Data Entry Levelgineer,115000,USD,115000,US,Remote,100,US,S,Small
+2021,Senior Level,FT,Data Entry Levelgineer,150000,USD,150000,US,Remote,100,US,M,Medium
+2021,Entry Level,FT,Data Entry Levelgineer,2250000,INR,30428,IN,Remote,100,IN,L,Large
+2021,Senior Level,FT,Machine Learning Entry Levelgineer,80000,EUR,94564,DE,Hybrid,50,DE,L,Large
+2021,Senior Level,FT,Director of Data Entry Levelgineering,82500,GBP,113476,GB,Remote,100,GB,M,Medium
+2021,Senior Level,FT,Lead Data Entry Levelgineer,75000,GBP,103160,GB,Remote,100,GB,S,Small
+2021,Entry Level,PT,AI SciEntry Leveltist,12000,USD,12000,PK,Remote,100,US,M,Medium
+2021,Mid Level,FT,Data Entry Levelgineer,38400,EUR,45391,NL,Remote,100,NL,L,Large
+2021,Entry Level,FT,Machine Learning SciEntry Leveltist,225000,USD,225000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,50000,USD,50000,NG,Remote,100,NG,L,Large
+2021,Mid Level,FT,Data SciEntry Levelce Entry Levelgineer,34000,EUR,40189,GR,Remote,100,GR,M,Medium
+2021,Entry Level,FT,Data Analyst,90000,USD,90000,US,Remote,100,US,S,Small
+2021,Mid Level,FT,Data Entry Levelgineer,200000,USD,200000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Big Data Entry Levelgineer,60000,USD,60000,ES,Hybrid,50,RO,M,Medium
+2021,Senior Level,FT,Principal Data Entry Levelgineer,200000,USD,200000,US,Remote,100,US,M,Medium
+2021,Entry Level,FT,Data Analyst,50000,USD,50000,US,Remote,100,US,M,Medium
+2021,Entry Level,FT,Applied Data SciEntry Leveltist,80000,GBP,110037,GB,Onsite,0,GB,L,Large
+2021,Entry Level,PT,Data Analyst,8760,EUR,10354,ES,Hybrid,50,ES,M,Medium
+2021,Mid Level,FT,Principal Data SciEntry Leveltist,151000,USD,151000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Machine Learning SciEntry Leveltist,120000,USD,120000,US,Hybrid,50,US,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,700000,INR,9466,IN,Onsite,0,IN,S,Small
+2021,Entry Level,FT,Machine Learning Entry Levelgineer,20000,USD,20000,IN,Remote,100,IN,S,Small
+2021,Senior Level,FT,Lead Data SciEntry Leveltist,3000000,INR,40570,IN,Hybrid,50,IN,L,Large
+2021,Entry Level,FT,Machine Learning Developer,100000,USD,100000,IQ,Hybrid,50,IQ,S,Small
+2021,Entry Level,FT,Data SciEntry Leveltist,42000,EUR,49646,FR,Hybrid,50,FR,M,Medium
+2021,Mid Level,FT,Applied Machine Learning SciEntry Leveltist,38400,USD,38400,VN,Remote,100,US,M,Medium
+2021,Senior Level,FT,Computer Vision Entry Levelgineer,24000,USD,24000,BR,Remote,100,BR,M,Medium
+2021,Entry Level,FT,Data SciEntry Leveltist,100000,USD,100000,US,Onsite,0,US,S,Small
+2021,Mid Level,FT,Data Analyst,90000,USD,90000,US,Remote,100,US,M,Medium
+2021,Mid Level,FT,ML Entry Levelgineer,7000000,JPY,63711,JP,Hybrid,50,JP,S,Small
+2021,Mid Level,FT,ML Entry Levelgineer,8500000,JPY,77364,JP,Hybrid,50,JP,S,Small
+2021,Senior Level,FT,Principal Data SciEntry Leveltist,220000,USD,220000,US,Onsite,0,US,L,Large
+2021,Entry Level,FT,Data SciEntry Leveltist,80000,USD,80000,US,Remote,100,US,M,Medium
+2021,Mid Level,FT,Data Analyst,135000,USD,135000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data SciEntry Levelce Manager,240000,USD,240000,US,Onsite,0,US,L,Large
+2021,Senior Level,FT,Data Entry Levelgineering Manager,150000,USD,150000,US,Onsite,0,US,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,82500,USD,82500,US,Remote,100,US,S,Small
+2021,Mid Level,FT,Data Entry Levelgineer,100000,USD,100000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Machine Learning Entry Levelgineer,70000,EUR,82744,BE,Hybrid,50,BE,M,Medium
+2021,Mid Level,FT,ReSenior Levelarch SciEntry Leveltist,53000,EUR,62649,FR,Hybrid,50,FR,M,Medium
+2021,Mid Level,FT,Data Entry Levelgineer,90000,USD,90000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data Entry Levelgineering Manager,153000,USD,153000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Cloud Data Entry Levelgineer,160000,USD,160000,BR,Remote,100,US,S,Small
+2021,Senior Level,FT,Director of Data SciEntry Levelce,168000,USD,168000,JP,Onsite,0,JP,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,150000,USD,150000,US,Remote,100,US,M,Medium
+2021,Mid Level,FT,Data SciEntry Leveltist,95000,CAD,75774,CA,Remote,100,CA,L,Large
+2021,Entry Level,FT,Data SciEntry Leveltist,13400,USD,13400,UA,Remote,100,UA,L,Large
+2021,Senior Level,FT,Data SciEntry Levelce Manager,144000,USD,144000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data SciEntry Levelce Entry Levelgineer,159500,CAD,127221,CA,Hybrid,50,CA,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,160000,SGD,119059,SG,Remote,100,IL,M,Medium
+2021,Mid Level,FT,Applied Machine Learning SciEntry Leveltist,423000,USD,423000,US,Hybrid,50,US,L,Large
+2021,Senior Level,FT,Data Analytics Manager,120000,USD,120000,US,Remote,100,US,M,Medium
+2021,Entry Level,FT,Machine Learning Entry Levelgineer,125000,USD,125000,US,Remote,100,US,S,Small
+2021,Executive Level,FT,Head of Data,230000,USD,230000,RU,Hybrid,50,RU,L,Large
+2021,Executive Level,FT,Head of Data SciEntry Levelce,85000,USD,85000,RU,Onsite,0,RU,M,Medium
+2021,Mid Level,FT,Data Entry Levelgineer,24000,EUR,28369,MT,Hybrid,50,MT,L,Large
+2021,Entry Level,FT,Data SciEntry Levelce Consultant,54000,EUR,63831,DE,Hybrid,50,DE,L,Large
+2021,Executive Level,FT,Director of Data SciEntry Levelce,110000,EUR,130026,DE,Hybrid,50,DE,M,Medium
+2021,Senior Level,FT,Data Specialist,165000,USD,165000,US,Remote,100,US,L,Large
+2021,Entry Level,FT,Data Entry Levelgineer,80000,USD,80000,US,Remote,100,US,L,Large
+2021,Executive Level,FT,Director of Data SciEntry Levelce,250000,USD,250000,US,Onsite,0,US,L,Large
+2021,Entry Level,FT,BI Data Analyst,55000,USD,55000,US,Hybrid,50,US,S,Small
+2021,Mid Level,FT,Data Architect,150000,USD,150000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Data Architect,170000,USD,170000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Data Entry Levelgineer,60000,GBP,82528,GB,Remote,100,GB,L,Large
+2021,Entry Level,FT,Data Analyst,60000,USD,60000,US,Remote,100,US,S,Small
+2021,Senior Level,FT,Principal Data SciEntry Leveltist,235000,USD,235000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,ReSenior Levelarch SciEntry Leveltist,51400,EUR,60757,PT,Hybrid,50,PT,L,Large
+2021,Senior Level,FT,Data Entry Levelgineering Manager,174000,USD,174000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,58000,MXN,2859,MX,Onsite,0,MX,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,30400000,CLP,40038,CL,Remote,100,CL,L,Large
+2021,Entry Level,FT,Machine Learning Entry Levelgineer,81000,USD,81000,US,Hybrid,50,US,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,420000,INR,5679,IN,Remote,100,US,S,Small
+2021,Mid Level,FT,Big Data Entry Levelgineer,1672000,INR,22611,IN,Onsite,0,IN,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,76760,EUR,90734,DE,Hybrid,50,DE,L,Large
+2021,Mid Level,FT,Data Entry Levelgineer,22000,EUR,26005,RO,Onsite,0,US,L,Large
+2021,Senior Level,FT,Finance Data Analyst,45000,GBP,61896,GB,Hybrid,50,GB,L,Large
+2021,Mid Level,FL,Machine Learning SciEntry Leveltist,12000,USD,12000,PK,Hybrid,50,PK,M,Medium
+2021,Mid Level,FT,Data Entry Levelgineer,4000,USD,4000,IR,Remote,100,IR,M,Medium
+2021,Senior Level,FT,Data Analytics Entry Levelgineer,50000,USD,50000,VN,Remote,100,GB,M,Medium
+2021,Executive Level,FT,Data SciEntry Levelce Consultant,59000,EUR,69741,FR,Remote,100,ES,S,Small
+2021,Senior Level,FT,Data Entry Levelgineer,65000,EUR,76833,RO,Hybrid,50,GB,S,Small
+2021,Mid Level,FT,Machine Learning Entry Levelgineer,74000,USD,74000,JP,Hybrid,50,JP,S,Small
+2021,Senior Level,FT,Data SciEntry Levelce Manager,152000,USD,152000,US,Remote,100,FR,L,Large
+2021,Entry Level,FT,Machine Learning Entry Levelgineer,21844,USD,21844,CO,Hybrid,50,CO,M,Medium
+2021,Mid Level,FT,Big Data Entry Levelgineer,18000,USD,18000,MD,Onsite,0,MD,S,Small
+2021,Senior Level,FT,Data SciEntry Levelce Manager,174000,USD,174000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,ReSenior Levelarch SciEntry Leveltist,120500,CAD,96113,CA,Hybrid,50,CA,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,147000,USD,147000,US,Hybrid,50,US,L,Large
+2021,Entry Level,FT,BI Data Analyst,9272,USD,9272,KE,Remote,100,KE,S,Small
+2021,Senior Level,FT,Machine Learning Entry Levelgineer,1799997,INR,24342,IN,Remote,100,IN,L,Large
+2021,Senior Level,FT,Data SciEntry Levelce Manager,4000000,INR,54094,IN,Hybrid,50,US,L,Large
+2021,Entry Level,FT,Data SciEntry Levelce Consultant,90000,USD,90000,US,Remote,100,US,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,52000,EUR,61467,DE,Hybrid,50,AT,M,Medium
+2021,Senior Level,FT,Machine Learning Infrastructure Entry Levelgineer,195000,USD,195000,US,Remote,100,US,M,Medium
+2021,Mid Level,FT,Data SciEntry Leveltist,32000,EUR,37825,ES,Remote,100,ES,L,Large
+2021,Senior Level,FT,ReSenior Levelarch SciEntry Leveltist,50000,USD,50000,FR,Remote,100,US,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,160000,USD,160000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,69600,BRL,12901,BR,Onsite,0,BR,S,Small
+2021,Senior Level,FT,Machine Learning Entry Levelgineer,200000,USD,200000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data Entry Levelgineer,165000,USD,165000,US,Onsite,0,US,M,Medium
+2021,Mid Level,FL,Data Entry Levelgineer,20000,USD,20000,IT,Onsite,0,US,L,Large
+2021,Senior Level,FT,Data Analytics Manager,120000,USD,120000,US,Onsite,0,US,L,Large
+2021,Mid Level,FT,Machine Learning Entry Levelgineer,21000,EUR,24823,SI,Hybrid,50,SI,L,Large
+2021,Mid Level,FT,ReSenior Levelarch SciEntry Leveltist,48000,EUR,56738,FR,Hybrid,50,FR,S,Small
+2021,Mid Level,FT,Data Entry Levelgineer,48000,GBP,66022,HK,Hybrid,50,GB,S,Small
+2021,Entry Level,FT,Big Data Entry Levelgineer,435000,INR,5882,IN,Onsite,0,CH,L,Large
+2021,Entry Level,FT,Machine Learning Entry Levelgineer,21000,EUR,24823,DE,Hybrid,50,DE,M,Medium
+2021,Senior Level,FT,Principal Data Entry Levelgineer,185000,USD,185000,US,Remote,100,US,L,Large
+2021,Entry Level,PT,Computer Vision Entry Levelgineer,180000,DKK,28609,DK,Hybrid,50,DK,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,76760,EUR,90734,DE,Hybrid,50,DE,L,Large
+2021,Mid Level,FT,Machine Learning Entry Levelgineer,75000,EUR,88654,BE,Remote,100,BE,M,Medium
+2021,Senior Level,FT,Data Analytics Manager,140000,USD,140000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Machine Learning Entry Levelgineer,180000,PLN,46597,PL,Remote,100,PL,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,85000,GBP,116914,GB,Hybrid,50,GB,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,2500000,INR,33808,IN,Onsite,0,IN,M,Medium
+2021,Mid Level,FT,Data SciEntry Leveltist,40900,GBP,56256,GB,Hybrid,50,GB,L,Large
+2021,Senior Level,FT,Machine Learning SciEntry Leveltist,225000,USD,225000,US,Remote,100,CA,L,Large
+2021,Executive Level,CT,Principal Data SciEntry Leveltist,416000,USD,416000,US,Remote,100,US,S,Small
+2021,Senior Level,FT,Data SciEntry Leveltist,110000,CAD,87738,CA,Remote,100,CA,S,Small
+2021,Mid Level,FT,Data SciEntry Leveltist,75000,EUR,88654,DE,Hybrid,50,DE,L,Large
+2021,Senior Level,FT,Data SciEntry Leveltist,135000,USD,135000,US,Onsite,0,US,L,Large
+2021,Senior Level,FT,Data Analyst,90000,CAD,71786,CA,Remote,100,CA,M,Medium
+2021,Entry Level,FT,Big Data Entry Levelgineer,1200000,INR,16228,IN,Remote,100,IN,L,Large
+2021,Senior Level,FT,ML Entry Levelgineer,256000,USD,256000,US,Remote,100,US,S,Small
+2021,Senior Level,FT,Director of Data Entry Levelgineering,200000,USD,200000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data Analyst,200000,USD,200000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Data Architect,180000,USD,180000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Head of Data SciEntry Levelce,110000,USD,110000,US,Onsite,0,US,S,Small
+2021,Mid Level,FT,ReSenior Levelarch SciEntry Leveltist,80000,CAD,63810,CA,Remote,100,CA,M,Medium
+2021,Mid Level,FT,Data SciEntry Leveltist,39600,EUR,46809,ES,Remote,100,ES,M,Medium
+2021,Entry Level,FT,Data SciEntry Leveltist,4000,USD,4000,VN,Onsite,0,VN,M,Medium
+2021,Entry Level,FT,Data Entry Levelgineer,1600000,INR,21637,IN,Hybrid,50,IN,M,Medium
+2021,Senior Level,FT,Data SciEntry Leveltist,130000,CAD,103691,CA,Remote,100,CA,L,Large
+2021,Mid Level,FT,Data Analyst,80000,USD,80000,US,Remote,100,US,L,Large
+2021,Mid Level,FT,Data Entry Levelgineer,110000,USD,110000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Data SciEntry Leveltist,165000,USD,165000,US,Remote,100,US,L,Large
+2021,Entry Level,FT,AI SciEntry Leveltist,1335000,INR,18053,IN,Remote,100,AS,S,Small
+2021,Mid Level,FT,Data Entry Levelgineer,52500,GBP,72212,GB,Hybrid,50,GB,L,Large
+2021,Entry Level,FT,Data SciEntry Leveltist,31000,EUR,36643,FR,Hybrid,50,FR,L,Large
+2021,Mid Level,FT,Data Entry Levelgineer,108000,TRY,12103,TR,Onsite,0,TR,M,Medium
+2021,Senior Level,FT,Data Entry Levelgineer,70000,GBP,96282,GB,Hybrid,50,GB,L,Large
+2021,Senior Level,FT,Principal Data Analyst,170000,USD,170000,US,Remote,100,US,M,Medium
+2021,Mid Level,FT,Data SciEntry Leveltist,115000,USD,115000,US,Hybrid,50,US,L,Large
+2021,Entry Level,FT,Data SciEntry Leveltist,90000,USD,90000,US,Remote,100,US,S,Small
+2021,Executive Level,FT,Principal Data Entry Levelgineer,600000,USD,600000,US,Remote,100,US,L,Large
+2021,Entry Level,FT,Data SciEntry Leveltist,2100000,INR,28399,IN,Remote,100,IN,M,Medium
+2021,Mid Level,FT,Data Analyst,93000,USD,93000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Big Data Architect,125000,CAD,99703,CA,Hybrid,50,CA,M,Medium
+2021,Mid Level,FT,Data Entry Levelgineer,200000,USD,200000,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Principal Data SciEntry Leveltist,147000,EUR,173762,DE,Remote,100,DE,M,Medium
+2021,Senior Level,FT,Machine Learning Entry Levelgineer,185000,USD,185000,US,Hybrid,50,US,L,Large
+2021,Executive Level,FT,Director of Data SciEntry Levelce,120000,EUR,141846,DE,Onsite,0,DE,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,130000,USD,130000,US,Hybrid,50,US,L,Large
+2021,Senior Level,FT,Data Analyst,54000,EUR,63831,DE,Hybrid,50,DE,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,1250000,INR,16904,IN,Remote,100,IN,S,Small
+2021,Senior Level,FT,Machine Learning Entry Levelgineer,4900000,INR,66265,IN,Onsite,0,IN,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,21600,EUR,25532,RS,Remote,100,DE,S,Small
+2021,Senior Level,FT,Lead Data Entry Levelgineer,160000,USD,160000,PR,Hybrid,50,US,S,Small
+2021,Mid Level,FT,Data Entry Levelgineer,93150,USD,93150,US,Onsite,0,US,M,Medium
+2021,Mid Level,FT,Data Entry Levelgineer,111775,USD,111775,US,Onsite,0,US,M,Medium
+2021,Mid Level,FT,Data Entry Levelgineer,250000,TRY,28016,TR,Remote,100,TR,M,Medium
+2021,Entry Level,FT,Data Entry Levelgineer,55000,EUR,65013,DE,Hybrid,50,DE,M,Medium
+2021,Entry Level,FT,Data Entry Levelgineer,72500,USD,72500,US,Remote,100,US,L,Large
+2021,Senior Level,FT,Computer Vision Entry Levelgineer,102000,BRL,18907,BR,Onsite,0,BR,M,Medium
+2021,Entry Level,FT,Data SciEntry Levelce Consultant,65000,EUR,76833,DE,Onsite,0,DE,L,Large
+2021,Entry Level,FT,Machine Learning Entry Levelgineer,85000,USD,85000,NL,Remote,100,DE,S,Small
+2021,Senior Level,FT,Data SciEntry Leveltist,65720,EUR,77684,FR,Hybrid,50,FR,M,Medium
+2021,Entry Level,FT,Data SciEntry Leveltist,100000,USD,100000,US,Remote,100,US,M,Medium
+2021,Entry Level,FT,Data SciEntry Leveltist,58000,USD,58000,US,Hybrid,50,US,L,Large
+2021,Senior Level,FT,AI SciEntry Leveltist,55000,USD,55000,ES,Remote,100,ES,L,Large
+2021,Senior Level,FT,Data SciEntry Leveltist,180000,TRY,20171,TR,Hybrid,50,TR,L,Large
+2021,Entry Level,FT,Business Data Analyst,50000,EUR,59102,LU,Remote,100,LU,L,Large
+2021,Mid Level,FT,Data Entry Levelgineer,112000,USD,112000,US,Remote,100,US,L,Large
+2021,Entry Level,FT,ReSenior Levelarch SciEntry Leveltist,100000,USD,100000,JE,Onsite,0,CN,L,Large
+2021,Mid Level,PT,Data Entry Levelgineer,59000,EUR,69741,NL,Remote,100,NL,L,Large
+2021,Senior Level,CT,Staff Data SciEntry Leveltist,105000,USD,105000,US,Remote,100,US,M,Medium
+2021,Mid Level,FT,ReSenior Levelarch SciEntry Leveltist,69999,USD,69999,CZ,Hybrid,50,CZ,L,Large
+2021,Senior Level,FT,Data SciEntry Levelce Manager,7000000,INR,94665,IN,Hybrid,50,IN,L,Large
+2021,Senior Level,FT,Head of Data,87000,EUR,102839,SI,Remote,100,SI,L,Large
+2021,Mid Level,FT,Data SciEntry Leveltist,109000,USD,109000,US,Hybrid,50,US,L,Large
+2021,Mid Level,FT,Machine Learning Entry Levelgineer,43200,EUR,51064,IT,Hybrid,50,IT,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,135000,USD,135000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,155000,USD,155000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,120600,USD,120600,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,130000,USD,130000,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,90000,USD,90000,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,170000,USD,170000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,150000,USD,150000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,102100,USD,102100,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,84900,USD,84900,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,136620,USD,136620,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,99360,USD,99360,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,90000,GBP,117789,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,80000,GBP,104702,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,146000,USD,146000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,123000,USD,123000,US,Remote,100,US,M,Medium
+2022,Entry Level,FT,Data Entry Levelgineer,40000,GBP,52351,GB,Remote,100,GB,M,Medium
+2022,Senior Level,FT,Data Analyst,99000,USD,99000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Analyst,116000,USD,116000,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data Analyst,106260,USD,106260,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data Analyst,126500,USD,126500,US,Onsite,0,US,M,Medium
+2022,Executive Level,FT,Data Entry Levelgineer,242000,USD,242000,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Data Entry Levelgineer,200000,USD,200000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,50000,GBP,65438,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,30000,GBP,39263,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,60000,GBP,78526,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,40000,GBP,52351,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,165220,USD,165220,US,Remote,100,US,M,Medium
+2022,Entry Level,FT,Data Entry Levelgineer,35000,GBP,45807,GB,Remote,100,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,120160,USD,120160,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,90320,USD,90320,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,181940,USD,181940,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,132320,USD,132320,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,220110,USD,220110,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,160080,USD,160080,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,180000,USD,180000,US,Onsite,0,US,L,Large
+2022,Senior Level,FT,Data SciEntry Leveltist,120000,USD,120000,US,Onsite,0,US,L,Large
+2022,Senior Level,FT,Data Analyst,124190,USD,124190,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Data Analyst,130000,USD,130000,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Data Analyst,110000,USD,110000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,170000,USD,170000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Analyst,115500,USD,115500,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,112900,USD,112900,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,90320,USD,90320,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,112900,USD,112900,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,90320,USD,90320,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,165400,USD,165400,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,132320,USD,132320,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Analyst,167000,USD,167000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,243900,USD,243900,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,136600,USD,136600,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,109280,USD,109280,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,128875,USD,128875,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,93700,USD,93700,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Head of Data SciEntry Levelce,224000,USD,224000,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Head of Data SciEntry Levelce,167875,USD,167875,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Analytics Entry Levelgineer,175000,USD,175000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,156600,USD,156600,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,108800,USD,108800,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,95550,USD,95550,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,113000,USD,113000,US,Onsite,0,US,L,Large
+2022,Senior Level,FT,Data Analyst,135000,USD,135000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Levelce Manager,161342,USD,161342,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Levelce Manager,137141,USD,137141,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,167000,USD,167000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,123000,USD,123000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,60000,GBP,78526,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,50000,GBP,65438,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,150000,USD,150000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,211500,USD,211500,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Architect,192400,USD,192400,CA,Remote,100,CA,M,Medium
+2022,Senior Level,FT,Data Architect,90700,USD,90700,CA,Remote,100,CA,M,Medium
+2022,Senior Level,FT,Data Analyst,130000,USD,130000,CA,Remote,100,CA,M,Medium
+2022,Senior Level,FT,Data Analyst,61300,USD,61300,CA,Remote,100,CA,M,Medium
+2022,Senior Level,FT,Data Analyst,130000,USD,130000,CA,Remote,100,CA,M,Medium
+2022,Senior Level,FT,Data Analyst,61300,USD,61300,CA,Remote,100,CA,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,160000,USD,160000,US,Onsite,0,US,L,Large
+2022,Senior Level,FT,Data SciEntry Leveltist,138600,USD,138600,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,136000,USD,136000,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data Analyst,58000,USD,58000,US,Onsite,0,US,S,Small
+2022,Executive Level,FT,Analytics Entry Levelgineer,135000,USD,135000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,170000,USD,170000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,123000,USD,123000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,189650,USD,189650,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,164996,USD,164996,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,ETL Developer,50000,EUR,54957,GR,Onsite,0,GR,M,Medium
+2022,Mid Level,FT,ETL Developer,50000,EUR,54957,GR,Onsite,0,GR,M,Medium
+2022,Executive Level,FT,Lead Data Entry Levelgineer,150000,CAD,118187,CA,Remote,100,CA,S,Small
+2022,Senior Level,FT,Data Analyst,132000,USD,132000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,165400,USD,165400,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Architect,208775,USD,208775,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Architect,147800,USD,147800,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,136994,USD,136994,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,101570,USD,101570,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,128875,USD,128875,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,93700,USD,93700,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Head of Machine Learning,6000000,INR,79039,IN,Hybrid,50,IN,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,132320,USD,132320,US,Remote,100,US,M,Medium
+2022,Entry Level,FT,Machine Learning Entry Levelgineer,28500,GBP,37300,GB,Remote,100,GB,L,Large
+2022,Senior Level,FT,Data Analyst,164000,USD,164000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,155000,USD,155000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Machine Learning Entry Levelgineer,95000,GBP,124333,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Machine Learning Entry Levelgineer,75000,GBP,98158,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,AI SciEntry Leveltist,120000,USD,120000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Analyst,112900,USD,112900,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,90320,USD,90320,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analytics Manager,145000,USD,145000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analytics Manager,105400,USD,105400,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Machine Learning Entry Levelgineer,80000,EUR,87932,FR,Remote,100,DE,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,90000,GBP,117789,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,215300,USD,215300,US,Remote,100,US,L,Large
+2022,Senior Level,FT,Data SciEntry Leveltist,158200,USD,158200,US,Remote,100,US,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,209100,USD,209100,US,Remote,100,US,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,154600,USD,154600,US,Remote,100,US,L,Large
+2022,Senior Level,FT,Data Analyst,115934,USD,115934,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Analyst,81666,USD,81666,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,175000,USD,175000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,75000,GBP,98158,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Data Analyst,58000,USD,58000,US,Onsite,0,US,S,Small
+2022,Senior Level,FT,Data Entry Levelgineer,183600,USD,183600,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Data Analyst,40000,GBP,52351,GB,Remote,100,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,180000,USD,180000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,55000,GBP,71982,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,35000,GBP,45807,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,60000,EUR,65949,GR,Remote,100,GR,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,45000,EUR,49461,GR,Remote,100,GR,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,60000,GBP,78526,GB,Remote,100,GB,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,45000,GBP,58894,GB,Remote,100,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,260000,USD,260000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Levelce Entry Levelgineer,60000,USD,60000,AR,Remote,100,MX,L,Large
+2022,Mid Level,FT,Data Entry Levelgineer,63900,USD,63900,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Machine Learning SciEntry Leveltist,160000,USD,160000,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Machine Learning SciEntry Leveltist,112300,USD,112300,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Data SciEntry Levelce Manager,241000,USD,241000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Levelce Manager,159000,USD,159000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,180000,USD,180000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,80000,USD,80000,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,82900,USD,82900,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,100800,USD,100800,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Data Entry Levelgineer,45000,EUR,49461,ES,Remote,100,ES,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140400,USD,140400,US,Onsite,0,US,L,Large
+2022,Mid Level,FT,Data Analyst,30000,GBP,39263,GB,Remote,100,GB,M,Medium
+2022,Mid Level,FT,Data Analyst,40000,EUR,43966,ES,Remote,100,ES,M,Medium
+2022,Mid Level,FT,Data Analyst,30000,EUR,32974,ES,Remote,100,ES,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,80000,EUR,87932,ES,Remote,100,ES,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,70000,EUR,76940,ES,Remote,100,ES,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,80000,GBP,104702,GB,Remote,100,GB,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,70000,GBP,91614,GB,Remote,100,GB,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,60000,EUR,65949,ES,Remote,100,ES,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,80000,EUR,87932,GR,Remote,100,GR,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,189650,USD,189650,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,164996,USD,164996,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data Analyst,40000,EUR,43966,GR,Remote,100,GR,M,Medium
+2022,Mid Level,FT,Data Analyst,30000,EUR,32974,GR,Remote,100,GR,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,75000,GBP,98158,GB,Remote,100,GB,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,60000,GBP,78526,GB,Remote,100,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,215300,USD,215300,US,Onsite,0,US,L,Large
+2022,Mid Level,FT,Data Entry Levelgineer,70000,EUR,76940,GR,Remote,100,GR,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,209100,USD,209100,US,Remote,100,US,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,154600,USD,154600,US,Remote,100,US,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,180000,USD,180000,US,Remote,100,US,M,Medium
+2022,Entry Level,FT,ML Entry Levelgineer,20000,EUR,21983,PT,Remote,100,PT,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,80000,USD,80000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Machine Learning Developer,100000,CAD,78791,CA,Remote,100,CA,M,Medium
+2022,Executive Level,FT,Director of Data SciEntry Levelce,250000,CAD,196979,CA,Hybrid,50,CA,L,Large
+2022,Mid Level,FT,Machine Learning Entry Levelgineer,120000,USD,120000,US,Remote,100,US,S,Small
+2022,Entry Level,FT,Computer Vision Entry Levelgineer,125000,USD,125000,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,NLP Entry Levelgineer,240000,CNY,37236,US,Hybrid,50,US,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,105000,USD,105000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Lead Machine Learning Entry Levelgineer,80000,EUR,87932,DE,Onsite,0,DE,M,Medium
+2022,Mid Level,FT,Business Data Analyst,1400000,INR,18442,IN,Remote,100,IN,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,2400000,INR,31615,IN,Remote,100,IN,L,Large
+2022,Mid Level,FT,Machine Learning Infrastructure Entry Levelgineer,53000,EUR,58255,PT,Hybrid,50,PT,L,Large
+2022,Entry Level,FT,Financial Data Analyst,100000,USD,100000,US,Hybrid,50,US,L,Large
+2022,Mid Level,PT,Data Entry Levelgineer,50000,EUR,54957,DE,Hybrid,50,DE,L,Large
+2022,Entry Level,FT,Data SciEntry Leveltist,1400000,INR,18442,IN,Remote,100,IN,M,Medium
+2022,Senior Level,FT,Principal Data SciEntry Leveltist,148000,EUR,162674,DE,Remote,100,DE,M,Medium
+2022,Entry Level,FT,Data Entry Levelgineer,120000,USD,120000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,ReSenior Levelarch SciEntry Leveltist,144000,USD,144000,US,Hybrid,50,US,L,Large
+2022,Senior Level,FT,Data SciEntry Leveltist,104890,USD,104890,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,100000,USD,100000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140000,USD,140000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Analyst,135000,USD,135000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Analyst,50000,USD,50000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,220000,USD,220000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140000,USD,140000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,140000,GBP,183228,GB,Onsite,0,GB,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,70000,GBP,91614,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,185100,USD,185100,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,220000,USD,220000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,200000,USD,200000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,120000,USD,120000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,120000,USD,120000,AE,Remote,100,AE,S,Small
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,65000,USD,65000,AE,Remote,100,AE,S,Small
+2022,Executive Level,FT,Data Entry Levelgineer,324000,USD,324000,US,Remote,100,US,M,Medium
+2022,Executive Level,FT,Data Entry Levelgineer,216000,USD,216000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,210000,USD,210000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,120000,USD,120000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,230000,USD,230000,US,Remote,100,US,M,Medium
+2022,Entry Level,PT,Data SciEntry Leveltist,100000,USD,100000,DZ,Hybrid,50,DZ,M,Medium
+2022,Mid Level,FL,Data SciEntry Leveltist,100000,USD,100000,CA,Remote,100,US,M,Medium
+2022,Entry Level,CT,Applied Machine Learning SciEntry Leveltist,29000,EUR,31875,TN,Remote,100,CZ,M,Medium
+2022,Senior Level,FT,Head of Data,200000,USD,200000,MY,Remote,100,US,M,Medium
+2022,Mid Level,FT,Principal Data Analyst,75000,USD,75000,CA,Remote,100,CA,S,Small
+2022,Mid Level,FT,Data SciEntry Leveltist,150000,PLN,35590,PL,Remote,100,PL,L,Large
+2022,Senior Level,FT,Machine Learning Developer,100000,CAD,78791,CA,Remote,100,CA,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,100000,USD,100000,BR,Remote,100,US,M,Medium
+2022,Mid Level,FT,Machine Learning SciEntry Leveltist,153000,USD,153000,US,Hybrid,50,US,M,Medium
+2022,Entry Level,FT,Data Entry Levelgineer,52800,EUR,58035,PK,Remote,100,DE,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,165000,USD,165000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,ReSenior Levelarch SciEntry Leveltist,85000,EUR,93427,FR,Hybrid,50,FR,L,Large
+2022,Entry Level,FT,Data SciEntry Leveltist,66500,CAD,52396,CA,Remote,100,CA,L,Large
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,57000,EUR,62651,NL,Remote,100,NL,L,Large
+2022,Mid Level,FT,Head of Data,30000,EUR,32974,EE,Remote,100,EE,S,Small
+2022,Entry Level,FT,Data SciEntry Leveltist,40000,USD,40000,JP,Remote,100,MY,L,Large
+2022,Mid Level,FT,Machine Learning Entry Levelgineer,121000,AUD,87425,AU,Remote,100,AU,L,Large
+2022,Senior Level,FT,Data Entry Levelgineer,115000,USD,115000,US,Remote,100,US,M,Medium
+2022,Entry Level,FT,Data SciEntry Leveltist,120000,AUD,86703,AU,Hybrid,50,AU,M,Medium
+2022,Mid Level,FT,Applied Machine Learning SciEntry Leveltist,75000,USD,75000,BO,Remote,100,US,L,Large
+2022,Mid Level,FT,ReSenior Levelarch SciEntry Leveltist,59000,EUR,64849,AT,Onsite,0,AT,L,Large
+2022,Entry Level,FT,ReSenior Levelarch SciEntry Leveltist,120000,USD,120000,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Applied Data SciEntry Leveltist,157000,USD,157000,US,Remote,100,US,L,Large
+2022,Entry Level,FT,Computer Vision Software Entry Levelgineer,150000,USD,150000,AU,Remote,100,AU,S,Small
+2022,Mid Level,FT,Business Data Analyst,90000,CAD,70912,CA,Hybrid,50,CA,L,Large
+2022,Entry Level,FT,Data Entry Levelgineer,65000,USD,65000,US,Remote,100,US,S,Small
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,65000,EUR,71444,IE,Remote,100,IE,S,Small
+2022,Entry Level,FT,Data Analytics Entry Levelgineer,20000,USD,20000,PK,Onsite,0,PK,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,48000,USD,48000,RU,Remote,100,US,S,Small
+2022,Senior Level,FT,Data SciEntry Levelce Manager,152500,USD,152500,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,62000,EUR,68147,FR,Remote,100,FR,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,115000,CHF,122346,CH,Onsite,0,CH,L,Large
+2022,Senior Level,FT,Applied Data SciEntry Leveltist,380000,USD,380000,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Data SciEntry Leveltist,88000,CAD,69336,CA,Remote,100,CA,M,Medium
+2022,Entry Level,FT,Computer Vision Entry Levelgineer,10000,USD,10000,PT,Remote,100,LU,M,Medium
+2022,Mid Level,FT,Data Analyst,20000,USD,20000,GR,Remote,100,GR,S,Small
+2022,Senior Level,FT,Data Analytics Lead,405000,USD,405000,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Data SciEntry Leveltist,135000,USD,135000,US,Remote,100,US,L,Large
+2022,Senior Level,FT,Applied Data SciEntry Leveltist,177000,USD,177000,US,Remote,100,US,L,Large
+2022,Mid Level,FT,Data SciEntry Leveltist,78000,USD,78000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,135000,USD,135000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,100000,USD,100000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,90320,USD,90320,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Analyst,85000,USD,85000,CA,Onsite,0,CA,M,Medium
+2022,Mid Level,FT,Data Analyst,75000,USD,75000,CA,Onsite,0,CA,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,214000,USD,214000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Machine Learning Entry Levelgineer,192600,USD,192600,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Architect,266400,USD,266400,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Architect,213120,USD,213120,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,112900,USD,112900,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,155000,USD,155000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,141300,USD,141300,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,102100,USD,102100,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Analyst,115934,USD,115934,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,81666,USD,81666,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,206699,USD,206699,US,Onsite,0,US,M,Medium
+2022,Mid Level,FT,Data Entry Levelgineer,99100,USD,99100,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,130000,USD,130000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,115000,USD,115000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,110500,USD,110500,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,130000,USD,130000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,99050,USD,99050,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,160000,USD,160000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,205300,USD,205300,US,Onsite,0,US,L,Large
+2022,Senior Level,FT,Data SciEntry Leveltist,140400,USD,140400,US,Onsite,0,US,L,Large
+2022,Senior Level,FT,Data SciEntry Leveltist,176000,USD,176000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,144000,USD,144000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,200100,USD,200100,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,160000,USD,160000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,145000,USD,145000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,70500,USD,70500,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,205300,USD,205300,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140400,USD,140400,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Analytics Entry Levelgineer,205300,USD,205300,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Analytics Entry Levelgineer,184700,USD,184700,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,175100,USD,175100,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,140250,USD,140250,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,116150,USD,116150,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,54000,USD,54000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Analyst,170000,USD,170000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Analyst,50000,GBP,65438,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data Analyst,80000,USD,80000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140000,USD,140000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,210000,USD,210000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140000,USD,140000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,100000,USD,100000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,69000,USD,69000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,210000,USD,210000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140000,USD,140000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,210000,USD,210000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,150075,USD,150075,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,100000,USD,100000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,25000,USD,25000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,126500,USD,126500,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,106260,USD,106260,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,220110,USD,220110,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,160080,USD,160080,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,105000,USD,105000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,110925,USD,110925,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data Analyst,35000,GBP,45807,GB,Onsite,0,GB,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,140000,USD,140000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,99000,USD,99000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Analyst,60000,USD,60000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Architect,192564,USD,192564,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Architect,144854,USD,144854,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,230000,USD,230000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,150000,USD,150000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analytics Manager,150260,USD,150260,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analytics Manager,109280,USD,109280,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data SciEntry Leveltist,210000,USD,210000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,170000,USD,170000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,160000,USD,160000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,Data SciEntry Leveltist,130000,USD,130000,US,Remote,100,US,M,Medium
+2022,Entry Level,FT,Data Analyst,67000,USD,67000,CA,Onsite,0,CA,M,Medium
+2022,Entry Level,FT,Data Analyst,52000,USD,52000,CA,Onsite,0,CA,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,154000,USD,154000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Entry Levelgineer,126000,USD,126000,US,Remote,100,US,M,Medium
+2022,Senior Level,FT,Data Analyst,129000,USD,129000,US,Onsite,0,US,M,Medium
+2022,Senior Level,FT,Data Analyst,150000,USD,150000,US,Remote,100,US,M,Medium
+2022,Mid Level,FT,AI SciEntry Leveltist,200000,USD,200000,IN,Remote,100,US,L,Large

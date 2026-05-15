@@ -1,0 +1,2099 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='ds_salaries' inline='true' name='federated.0mwh2l31n3oomx14u44s9107dbki' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='ds_salaries' name='textscan.1h2s13f0e1c88310pgprt1x6hisi'>
+            <connection class='textscan' directory='C:/Users/Bhanu/OneDrive/Desktop/AI &amp; Data Science Salary Intelligence Dashboard/Data' filename='ds_salaries.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1h2s13f0e1c88310pgprt1x6hisi' name='ds_salaries.csv' table='[ds_salaries#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='work_year' ordinal='0' />
+            <column datatype='string' name='Experience_Level' ordinal='1' />
+            <column datatype='string' name='employment Type' ordinal='2' />
+            <column datatype='string' name='job_title' ordinal='3' />
+            <column datatype='integer' name='salary' ordinal='4' />
+            <column datatype='string' name='Salary Currency' ordinal='5' />
+            <column datatype='integer' name='salary_in_usd' ordinal='6' />
+            <column datatype='string' name='Employee Residence' ordinal='7' />
+            <column datatype='string' name='work_type' ordinal='8' />
+            <column datatype='integer' name='remote_ratio' ordinal='9' />
+            <column datatype='string' name='company_location' ordinal='10' />
+            <column datatype='string' name='company_size' ordinal='11' />
+            <column datatype='string' name='Company Size Name' ordinal='12' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>work_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[work_year]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>work_year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Experience_Level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Experience_Level]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>Experience_Level</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>employment Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[employment Type]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>employment Type</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_title]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>job_title</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>salary</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[salary]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>salary</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Salary Currency</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Salary Currency]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>Salary Currency</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>salary_in_usd</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[salary_in_usd]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>salary_in_usd</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Employee Residence</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Employee Residence]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>Employee Residence</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>work_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[work_type]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>work_type</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>remote_ratio</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[remote_ratio]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>remote_ratio</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>company_location</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[company_location]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>company_location</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>company_size</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[company_size]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>company_size</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Company Size Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Company Size Name]</local-name>
+            <parent-name>[ds_salaries.csv]</parent-name>
+            <remote-alias>Company Size Name</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='ds_salaries.csv' datatype='table' name='[__tableau_internal_object_id__].[ds_salaries.csv_F872507740204C808E88C8A46FE4C984]' role='measure' type='quantitative' />
+      <column caption='Company Location' datatype='string' name='[company_location]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+      <column caption='Company Size1' datatype='string' name='[company_size]' role='dimension' type='nominal' />
+      <column caption='Job Title' datatype='string' name='[job_title]' role='dimension' type='nominal' />
+      <column caption='Remote Ratio' datatype='integer' name='[remote_ratio]' role='measure' type='quantitative' />
+      <column caption='Salary' datatype='integer' name='[salary]' role='measure' type='quantitative' />
+      <column aggregation='Sum' caption='Salary In Usd' datatype='integer' name='[salary_in_usd]' role='dimension' type='ordinal' />
+      <column caption='Work Type' datatype='string' name='[work_type]' role='dimension' type='nominal' />
+      <column caption='Work Year' datatype='integer' name='[work_year]' role='dimension' type='quantitative' />
+      <column-instance column='[salary_in_usd]' derivation='None' name='[none:salary_in_usd:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[work_type]' derivation='None' name='[none:work_type:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:work_type:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Hybrid&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Remote&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Onsite&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:salary_in_usd:ok]' type='palette'>
+            <map to='#499894'>
+              <bucket>9272</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>21844</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>33808</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>43331</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>51519</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>60000</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>67000</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>75000</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>84900</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>94564</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>103691</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>113000</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>124333</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>138600</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>153667</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>170000</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>192564</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>230000</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>600000</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>2859</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>18053</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>28476</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>40000</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>48000</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>56256</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>63900</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>71786</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>79833</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>90734</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>99703</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>110037</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>118187</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>135000</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>148261</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>164000</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>185000</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>213120</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>324000</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>5707</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>20000</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>31615</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>40570</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>50000</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>58255</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>65438</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>72500</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>82500</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>93000</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>102100</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>112000</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>120600</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>136994</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>151000</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>165400</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>189650</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>220000</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>412000</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>12000</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>24342</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>36643</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>45760</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>53192</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>61896</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>69336</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>76958</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>87425</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>96113</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>105400</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>115500</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>127221</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>141300</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>156600</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>175100</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>200000</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>242000</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>9466</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>21983</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>35590</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>43966</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>52000</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>60757</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>68147</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>75774</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>85000</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>94665</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>104702</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>113476</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>125000</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>140000</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>154000</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>173762</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>192600</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>235000</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>5882</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>20171</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>31875</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>41689</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>50180</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>58894</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>65949</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>73000</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>82528</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>93150</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>102839</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>112300</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>122346</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>137141</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>152000</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>167000</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>190000</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>220110</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>416000</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>16904</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>28369</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>39263</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>47282</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>55000</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>63810</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>70912</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>79039</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>90320</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>99100</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>109280</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>117789</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>132000</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>147000</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>161342</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>183600</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>210000</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>270000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>4000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>18442</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>28609</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>40038</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>49268</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>56738</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>64849</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>71982</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>80000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>91000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>100000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>110500</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>119059</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>136000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>150000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>164996</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>185100</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>214000</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>325000</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>15966</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>26005</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>38400</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>46759</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>54742</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>62726</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>70139</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>78526</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>89294</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>99000</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>109000</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>116914</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>130026</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>145000</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>160000</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>181940</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>208775</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>260000</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>6072</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>21637</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>32974</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>42000</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>51064</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>59102</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>66022</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>74000</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>82744</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>93427</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>103000</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>112872</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>123000</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>138000</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>152500</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>167875</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>190200</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>224000</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>423000</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>12103</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>24823</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>37236</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>45807</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>54000</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>62000</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>69741</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>77364</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>87738</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>96282</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>106000</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>115934</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>128875</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>141846</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>157000</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>176000</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>200100</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>243900</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>12901</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>25000</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>37300</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>45896</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>54094</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>62649</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>69999</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>77684</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>87932</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>98000</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>106260</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>116000</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>129000</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>144000</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>158200</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>177000</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>205300</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>250000</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>16228</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>28016</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>38776</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>46809</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>54957</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>63711</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>70500</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>78791</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>90000</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>99050</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>109024</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>117104</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>130800</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>146000</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>160080</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>183228</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>209100</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>266400</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>18000</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>28399</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>39916</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>47899</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>56000</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>63831</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>71444</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>79197</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>90700</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>99360</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>110000</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>118000</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>132320</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>147800</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>162674</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>184700</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>211500</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>276000</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>10000</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>22611</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>35735</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>45391</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>52351</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>61300</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>68428</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>76833</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>86703</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>95550</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>104890</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>114047</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>126000</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>140250</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>154600</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>174000</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>195000</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>240000</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>8000</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>21669</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>33511</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>42197</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>51321</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>59303</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>66265</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>74130</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>82900</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>93700</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>103160</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>112900</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>124190</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>138350</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>153000</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>168000</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>192400</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>225000</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>450000</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>5409</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>18907</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>29751</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>40189</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>49461</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>58000</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>65000</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>72000</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>81000</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>91237</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>100800</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>110925</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>120000</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>136600</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>150075</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>165000</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>187442</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>215300</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>380000</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>13400</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>25532</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>37825</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>46597</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>54238</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>62651</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>70000</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>78000</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>88654</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>98158</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>108800</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>116150</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>130000</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>144854</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>159000</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>180000</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>206699</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>256000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>10354</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>24000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>36259</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>45618</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>52396</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>61467</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>69000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>76940</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>87000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>95746</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>105000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>115000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>126500</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>140400</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>155000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>175000</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>196979</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>241000</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>5679</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>19609</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>30428</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>40481</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>49646</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>58035</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>65013</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>72212</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>81666</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>91614</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>101570</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>111775</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>120160</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>136620</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>150260</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>165220</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>188000</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>216000</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>405000</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='ds_salaries.csv' id='ds_salaries.csv_F872507740204C808E88C8A46FE4C984'>
+            <properties context=''>
+              <relation connection='textscan.1h2s13f0e1c88310pgprt1x6hisi' name='ds_salaries.csv' table='[ds_salaries#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='work_year' ordinal='0' />
+                  <column datatype='string' name='Experience_Level' ordinal='1' />
+                  <column datatype='string' name='employment Type' ordinal='2' />
+                  <column datatype='string' name='job_title' ordinal='3' />
+                  <column datatype='integer' name='salary' ordinal='4' />
+                  <column datatype='string' name='Salary Currency' ordinal='5' />
+                  <column datatype='integer' name='salary_in_usd' ordinal='6' />
+                  <column datatype='string' name='Employee Residence' ordinal='7' />
+                  <column datatype='string' name='work_type' ordinal='8' />
+                  <column datatype='integer' name='remote_ratio' ordinal='9' />
+                  <column datatype='string' name='company_location' ordinal='10' />
+                  <column datatype='string' name='company_size' ordinal='11' />
+                  <column datatype='string' name='Company Size Name' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Average Salary'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#75a1c7' fontname='Berlin Sans FB Demi' fontsize='10'>Average Salary by Experience Level</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='ds_salaries' name='federated.0mwh2l31n3oomx14u44s9107dbki' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mwh2l31n3oomx14u44s9107dbki'>
+            <column datatype='string' name='[Experience_Level]' role='dimension' type='nominal' />
+            <column-instance column='[salary_in_usd]' derivation='Avg' name='[avg:salary_in_usd:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Experience_Level]' derivation='None' name='[none:Experience_Level:nk]' pivot='key' type='nominal' />
+            <column aggregation='Sum' caption='Salary In Usd' datatype='integer' name='[salary_in_usd]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' value='n#,##0,.00K;-#,##0,.00K' />
+            <format attr='height' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:Experience_Level:nk]' value='77' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:Experience_Level:nk]' value='188' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:Experience_Level:nk]' />
+              <text column='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mwh2l31n3oomx14u44s9107dbki].[none:Experience_Level:nk]</rows>
+        <cols>[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]</cols>
+      </table>
+      <simple-id uuid='{48C735CC-A98F-4169-B776-60B6B7B658D0}' />
+    </worksheet>
+    <worksheet name='Global Salary Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#75a1c7' fontname='Berlin Sans FB Demi' fontsize='10'>Global Salary Distribution</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='ds_salaries' name='federated.0mwh2l31n3oomx14u44s9107dbki' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0mwh2l31n3oomx14u44s9107dbki'>
+            <column-instance column='[salary_in_usd]' derivation='Avg' name='[avg:salary_in_usd:qk]' pivot='key' type='quantitative' />
+            <column caption='Company Location' datatype='string' name='[company_location]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[company_location]' derivation='None' name='[none:company_location:nk]' pivot='key' type='nominal' />
+            <column aggregation='Sum' caption='Salary In Usd' datatype='integer' name='[salary_in_usd]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[Longitude (generated)]' field-type='quantitative' max='39306213.497663528' min='-43930269.527063079' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[Latitude (generated)]' field-type='quantitative' max='18225269.235915493' min='-9188794.9970535133' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='omit-on-special' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[Longitude (generated)]' value='false' />
+            <format attr='break-on-special' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[Longitude (generated)]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[Longitude (generated)]' value='false' />
+            <format attr='omit-on-special' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:company_location:nk]' value='false' />
+            <format attr='break-on-special' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:company_location:nk]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:company_location:nk]' value='false' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:company_location:nk]' />
+              <color column='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' />
+              <geometry column='[federated.0mwh2l31n3oomx14u44s9107dbki].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0mwh2l31n3oomx14u44s9107dbki].[Latitude (generated)]</rows>
+        <cols>[federated.0mwh2l31n3oomx14u44s9107dbki].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{8280E2A8-5E21-4D5D-83A0-014B9FF7439C}' />
+    </worksheet>
+    <worksheet name='Remote Vs Onsite'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#75a1c7' fontname='Berlin Sans FB Demi' fontsize='10'>Remote vs Onsite </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='ds_salaries' name='federated.0mwh2l31n3oomx14u44s9107dbki' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mwh2l31n3oomx14u44s9107dbki'>
+            <column-instance column='[salary_in_usd]' derivation='Avg' name='[avg:salary_in_usd:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[work_type]' derivation='None' name='[none:work_type:nk]' pivot='key' type='nominal' />
+            <column aggregation='Sum' caption='Salary In Usd' datatype='integer' name='[salary_in_usd]' role='dimension' type='ordinal' />
+            <column caption='Work Type' datatype='string' name='[work_type]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' value='148' />
+            <format attr='text-format' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' value='n#,##0,.00K;-#,##0,.00K' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' value='164' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' />
+              <text column='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]</rows>
+        <cols>[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]</cols>
+      </table>
+      <simple-id uuid='{16DA3F8F-8AB2-4E68-A739-4F7189DFA960}' />
+    </worksheet>
+    <worksheet name='Salary Trend Over Time'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#75a1c7' fontname='Berlin Sans FB Demi' fontsize='10'>Salary Trend Over Time</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='ds_salaries' name='federated.0mwh2l31n3oomx14u44s9107dbki' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mwh2l31n3oomx14u44s9107dbki'>
+            <column-instance column='[salary_in_usd]' derivation='Avg' name='[avg:salary_in_usd:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[work_type]' derivation='None' name='[none:work_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[work_year]' derivation='None' name='[none:work_year:qk]' pivot='key' type='quantitative' />
+            <column aggregation='Sum' caption='Salary In Usd' datatype='integer' name='[salary_in_usd]' role='dimension' type='ordinal' />
+            <column caption='Work Type' datatype='string' name='[work_type]' role='dimension' type='nominal' />
+            <column caption='Work Year' datatype='integer' name='[work_year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' />
+              <text column='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]</rows>
+        <cols>[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_year:qk]</cols>
+      </table>
+      <simple-id uuid='{38369367-8EC2-4484-B56B-88499BF5AF86}' />
+    </worksheet>
+    <worksheet name='Top Paying Roles'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#75a1c7' fontname='Berlin Sans FB Demi' fontsize='10'>Top Paying AI &amp; Data Roles</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='ds_salaries' name='federated.0mwh2l31n3oomx14u44s9107dbki' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mwh2l31n3oomx14u44s9107dbki'>
+            <column-instance column='[salary_in_usd]' derivation='Avg' name='[avg:salary_in_usd:qk]' pivot='key' type='quantitative' />
+            <column caption='Job Title' datatype='string' name='[job_title]' role='dimension' type='nominal' />
+            <column-instance column='[job_title]' derivation='None' name='[none:job_title:nk]' pivot='key' type='nominal' />
+            <column aggregation='Sum' caption='Salary In Usd' datatype='integer' name='[salary_in_usd]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:job_title:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='AVG([salary_in_usd])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:job_title:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:job_title:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0mwh2l31n3oomx14u44s9107dbki].[none:job_title:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:job_title:nk]' value='62' />
+            <format attr='text-format' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' value='n#,##0,.00K;-#,##0,.00K' />
+            <format attr='height' field='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:job_title:nk]' value='55' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' />
+              <text column='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mwh2l31n3oomx14u44s9107dbki].[none:job_title:nk]</rows>
+        <cols>[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]</cols>
+      </table>
+      <simple-id uuid='{F29837B3-90A4-44EF-A0E7-47FEAEE59346}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='AI &amp; Data Science Salary Intelligence Dashboard'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f17b79' fontname='Berlin Sans FB Demi'>AI &amp; Data Science Salary Intelligence Dashboard</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='868' maxwidth='1466' minheight='868' minwidth='1466' preset-index='0' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98156' id='23' param='vert' type-v2='layout-flow' w='98908' x='546' y='922'>
+            <zone h='5646' id='24' type-v2='title' w='98908' x='546' y='922'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='92510' id='21' type-v2='layout-basic' w='98908' x='546' y='6568'>
+              <zone h='64086' id='7' param='horz' type-v2='layout-flow' w='98908' x='546' y='6568'>
+                <zone h='64086' id='5' type-v2='layout-basic' w='87994' x='546' y='6568'>
+                  <zone h='32037' id='3' name='Top Paying Roles' w='43994' x='546' y='6568'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='32037' id='15' name='Average Salary' w='44000' x='44540' y='6568'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='32049' id='17' name='Remote Vs Onsite' w='43994' x='546' y='38605'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='32049' id='19' name='Salary Trend Over Time' w='44000' x='44540' y='38605'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+                <zone fixed-size='160' h='64086' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='10914' x='88540' y='6568'>
+                  <zone h='9332' id='8' name='Top Paying Roles' pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' type-v2='color' w='10914' x='88540' y='6568'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='15438' id='16' name='Average Salary' pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:Experience_Level:nk]' type-v2='color' w='10914' x='88540' y='15900'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='12558' id='18' name='Remote Vs Onsite' pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' type-v2='color' w='10914' x='88540' y='31338'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='28424' id='20' name='Global Salary Distribution' w='98908' x='546' y='70654'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontcolor='#f17b79' fontname='Berlin Sans FB Demi'>AI &amp; Data Science Salary Intelligence Dashboard</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1650' minheight='1650' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='26' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98156' id='25' param='vert' type-v2='layout-flow' w='98908' x='546' y='922'>
+                <zone h='5646' id='24' type-v2='title' w='98908' x='546' y='922'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='270' h='32037' id='3' is-fixed='true' name='Top Paying Roles' w='43994' x='546' y='6568'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9332' id='8' name='Top Paying Roles' pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' type-v2='color' w='10914' x='88540' y='6568'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='270' h='32037' id='15' is-fixed='true' name='Average Salary' w='44000' x='44540' y='6568'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15438' id='16' name='Average Salary' pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:Experience_Level:nk]' type-v2='color' w='10914' x='88540' y='15900'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='270' h='32049' id='17' is-fixed='true' name='Remote Vs Onsite' w='43994' x='546' y='38605'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='12558' id='18' name='Remote Vs Onsite' pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' type-v2='color' w='10914' x='88540' y='31338'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='270' h='32049' id='19' is-fixed='true' name='Salary Trend Over Time' w='44000' x='44540' y='38605'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='239' h='28424' id='20' is-fixed='true' name='Global Salary Distribution' w='98908' x='546' y='70654'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{E4DFB40B-527B-4CDD-86B3-5B33CC661210}' />
+    </dashboard>
+  </dashboards>
+  <windows pres-mode='true' saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='Top Paying Roles'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EDFEA48F-EC1E-4D38-ADF0-CC677B1394AF}' />
+    </window>
+    <window class='worksheet' name='Average Salary'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:Experience_Level:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3EECB066-F645-4C4E-92F7-36294B4228FF}' />
+    </window>
+    <window class='worksheet' name='Remote Vs Onsite'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EF12D4DC-2192-4E30-8161-8D63E3C75756}' />
+    </window>
+    <window class='worksheet' name='Global Salary Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[avg:salary_in_usd:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{29A55CC1-010F-40D0-A72C-4E2DD498B1BB}' />
+    </window>
+    <window class='worksheet' name='Salary Trend Over Time'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mwh2l31n3oomx14u44s9107dbki].[none:work_type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B959291B-CF83-4D24-9820-14D2FF747E1E}' />
+    </window>
+    <window class='dashboard' maximized='true' name='AI &amp; Data Science Salary Intelligence Dashboard'>
+      <viewpoints>
+        <viewpoint name='Average Salary'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Global Salary Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Remote Vs Onsite'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Salary Trend Over Time'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top Paying Roles'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{7DF29678-8861-4102-AD9F-8184613DDAF8}' />
+    </window>
+  </windows>
+</workbook>
